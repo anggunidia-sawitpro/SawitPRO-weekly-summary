@@ -1,0 +1,6 @@
+{
+  "name": "SawitPRO Weekly Summary Dashboard",
+  "description": "Executive & Admin weekly operational summary dashboard for SawitPRO Leads Mapping and Engagement reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
